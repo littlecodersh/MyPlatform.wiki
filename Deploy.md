@@ -60,7 +60,13 @@ Token可以随意填写，只要满足要求（之后会用到，记一下）。
 
 ##本地文件
 
-你首先需要把本项目下载到本地，你可以选择[下载压缩包](https://github.com/littlecodersh/MyPlatform/archive/master.zip)或者通过命令安装：
+你首先需要使用pip安装一个依赖包，在命令行运行该命令即可：（如果显示没有pip，可以百度一下"Python 安装pip"）
+
+```bash
+pip install requests
+```
+
+之后你需要把本项目下载到本地，你可以选择[下载压缩包](https://github.com/littlecodersh/MyPlatform/archive/master.zip)或者通过命令安装：
 
 ```bash
 git clone https://github.com/littlecodersh/MyPlatform.git
